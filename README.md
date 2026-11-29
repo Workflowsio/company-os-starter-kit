@@ -7,6 +7,10 @@
 
 # Company OS Starter Kit
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/Workflowsio/company-os-starter-kit/version.svg)](https://yarkr.com/arks/workflowsio/company-os-starter-kit)
+<!-- yarkr:badges:end -->
+
 **Build the context layer your agents read before they do real work.**
 
 A runnable scaffold for the versioned store of company knowledge, rules, account state and playbooks your agents load before they act: five content roots, the agent config, a flat skill library, a tiered safety guard, and the machinery that stops the numbers in your own docs from lying to you.
@@ -141,6 +145,40 @@ No manual markdown editing required. Hour one is three files: the identity block
 </table>
 
 ---
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/workflowsio/company-os-starter-kit) as the ark [workflowsio/company-os-starter-kit](https://yarkr.com/arks/workflowsio/company-os-starter-kit), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync workflowsio/company-os-starter-kit
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:workflowsio/company-os-starter-kit/discovery-prep
+npx yarkr-cli add skill:workflowsio/company-os-starter-kit/gtm-strategist
+npx yarkr-cli add skill:workflowsio/company-os-starter-kit/icp-modeller
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add workflowsio/company-os-starter-kit
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/workflowsio/company-os-starter-kit`.
+<!-- yarkr:install:end -->
 
 ## What ships in `.claude/`
 
